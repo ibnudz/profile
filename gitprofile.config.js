@@ -180,7 +180,7 @@ const config = {
 
   // Optional Footer. Supports plain text or HTML.
   footer: `Copyright © <a 
-      class="text-primary" href="https://github.com/ibnudz/profile"
+      class="text-primary" href="https://github.com/ibnudz/"
       target="_blank"
       rel="noreferrer"
     >Ibnubert.</a> All Rights Reserved❤️`,
